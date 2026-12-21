@@ -3,30 +3,12 @@
 **Product Lead · 0→1, Growth & AI Products**  
 Barcelona · Remote
 
-I lead products from discovery and strategy to launch and growth, combining product management, customer research and hands-on execution across EdTech, fintech and consumer technology.
+I lead products from customer research to launch and growth. I also advise teams on product strategy and early-stage validation.
 
-**Consulting & advisory:** Product strategy, discovery, AI products and 0→1 execution.  
-[Contra](https://contra.com/dokarpov) · [GLG](https://glg.com/) · [LinkedIn](https://www.linkedin.com/in/dokarpov/) · [Email](mailto:dokarpov@gmail.com)
+## Selected work
 
-## Featured products
+- **[Planriva](https://dokarpov.github.io/planriva-site/):** Helps architecture studios check IFC models, resolve issues with specialists, and verify changes before handover.
+- **[Oído](https://dokarpov.github.io/oido-site/):** Lets guests browse menus, order, and leave feedback from their phones at independent hospitality businesses.
+- **[Decision Systems](https://dokarpov.github.io/decision-systems/):** Open-source decision routing for workflows that combine automation and human review.
 
-**[Oído](https://dokarpov.github.io/oido-site/)** — Multilingual QR storefronts for local businesses, bringing menus, services, ordering and customer feedback into one mobile experience.  
-[Explore Oído](https://dokarpov.github.io/oido-site/) · [Investor overview](https://dokarpov.github.io/oido-site/investors/)
-
-**[RoleHint](https://dokarpov.github.io/rolehint/site/)** — Job discovery and application decisions, from hiring eligibility and experience matching to application tracking.
-
-**[Acorde](https://dokarpov.github.io/intake-integrity-site/preview/)** — Checks incoming enquiries, resolves clear customer identities and sends uncertain matches for review before CRM entry.
-
-## More products
-
-**[Planriva](https://dokarpov.github.io/planriva-site/preview/)** — Review drawing and model discrepancies with supporting references and architect decisions.
-
-**[Rilatu](https://dokarpov.github.io/rilatu/)** — Connect contracts, invoices and payments into a traceable record of professional history.
-
-**[DARIA.EXE](https://dokarpov.github.io/daria-exe/)** — A playable investigation game about choices under uncertainty.
-
-## Open source
-
-**[Decision Systems](https://dokarpov.github.io/decision-systems/)** — Decision routing for workflows that need to distinguish automatic steps from human review.
-
-**[Policy Kit](https://github.com/dokarpov/policy-kit)** — Action permission rules for automation, approvals and blocked operations.
+[LinkedIn](https://www.linkedin.com/in/dokarpov/) · [Contra](https://contra.com/dokarpov) · [Email](mailto:dokarpov@gmail.com)
